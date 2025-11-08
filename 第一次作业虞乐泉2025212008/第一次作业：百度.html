@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>百度一下，你就知道</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      height: 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header>div>span {
+      font-size: 13px;
+      margin: 0 12px;
+    }
+
+    .header .head_right .denlu {
+      width: 48px;
+      height: 24px;
+      background-color: rgb(78, 100, 242);
+      color: white;
+      text-align: center;
+      border-radius: 4px;
+    }
+
+    .head_left {
+      display: flex;
+    }
+
+    .head_right {
+      display: flex;
+    }
+
+    .main {
+      width: 654px;
+      height: 600px;
+      display: block;
+      margin: auto;
+    }
+
+    .logo {
+      width: 270px;
+      height: 129spx;
+      display: block;
+      margin: 0 auto;
+    }
+
+    form {
+      width: 645px;
+      height: 44px;
+      /*background-color: brown;*/
+      display: flex;
+      justify-content: left;
+      position: relative;
+
+    }
+
+    form .txt {
+      width: 550px;
+      height: 44px;
+      border-radius: 10px 0px 0px 10px;
+      background-color: rgba(255, 255, 255, 0.929);
+      border-right: 0px;
+      border-color: rgb(78, 100, 242);
+      padding-left: 20px;
+      font-size: 15px;
+
+    }
+
+    form .btn {
+      background-color: rgb(78, 100, 242);
+      height: 48px;
+      width: 108px;
+      border-radius: 0px 10px 10px 0px;
+      color: aliceblue;
+      border: 0px;
+      font-size: 17px;
+    }
+
+    .ai {
+      color: rgb(78, 100, 242);
+      font-size: 30px;
+    }
+
+    form>span {
+      position: absolute;
+      width: 60px;
+      height: 20px;
+      right: 120px;
+      top: 32%
+    }
+
+    .wenai {
+      background-image: url(https://psstatic.cdn.bcebos.com/aife/static/wenAI_1761814195000.png);
+      background-size: 100%;
+      background-position: 0px;
+    }
+
+    .resou {
+      position: absolute;
+      width: 654px;
+      height: 320px;
+      top: 50%;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="head_left">
+      <span>新闻</span>
+      <span>hao123</span>
+      <span>贴吧</span>
+      <span>视频</span>
+      <span>地图</span>
+      <span>图片</span>
+      <span>网盘</span>
+      <span>文库</span>
+      <span class="ai">Ai+</span>
+      <span>更多</span>
+    </div>
+    <div class="head_right">
+      <span>设置</span>
+      <span class="denlu">登录</span>
+    </div>
+  </div>
+  <div class="main">
+    <img class="logo" src="https://www.baidu.com/img/PCtm_d9c8750bed0b3c7d089fa7d55720d6cf.png" title="点击一下，了解更多">
+    <form>
+      <input class="txt" type="text" placeholder="定档！孙颖莎将来贺州钟山录制节目！">
+      <input class="btn" type="button" value="百度一下">
+      <span class="wenai"></span>
+    </form>
+    <img class="resou" src="热搜.png">
+  </div>
+</body>
+
+</html>
