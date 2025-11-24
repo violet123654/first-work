@@ -1,3 +1,12 @@
+html.body {
+  height: 100%;
+}
+
+* {
+  margin: auto;
+  /*text-align: center;*/
+}
+
 .box {
   width: 500px;
   padding: 10px;
