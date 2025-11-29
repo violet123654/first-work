@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script>
+    let obj = { name: "Billy", age: 21, gender: 'male' };
+    function copy(insertObj) {
+      let newObj = {};
+      for (let i in insertObj) {
+        newObj[i] = insertObj[i];
+      }
+      return newObj;
+    }
+    let obj1 = copy(obj);
+    let obj2 = Object.assign({}, obj);
+    let obj3 = { ...obj };
+    let arr = [];
+    arr.push(obj1, obj2, obj3);
+    console.table(arr);
+  </script>
+</head>
+
+<body>
+  <form action="">
+    <input type="text" placeholder="姓名">
+    <input type="text" placeholder="年龄">
+    <input type="text" placeholder="性别">
+  </form>
+
+</body>
+
+</html>
