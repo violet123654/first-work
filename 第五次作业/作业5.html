@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>史</title>
+</head>
+
+<body>
+  <script>
+    function xunhuan(x, n) {
+      let result = 1;
+      for (let i = 0; i < n; i++) {
+        result *= x;
+      }
+      return result;
+    }
+    console.log(pow(2, 3));
+    const digui = (x, n) => {
+      if (n == 1)
+        return x;
+      else
+        return digui(x, n - 1) * x;
+    }
+
+    var name = 'window'
+    function Person(name) {
+      this.name = name
+      this.foo1 = function () {// 普通函数，返回一个普通函数
+        console.log(this.name)
+      }
+      this.foo2 = () => console.log(this.name)
+      this.foo3 = function () {
+        return function () {
+          console.log(this.name)
+        }
+      }
+      this.foo4 = function () {// 普通函数，返回一个箭头函数
+        return () => {
+          console.log(this.name)
+        }
+      }
+    }
+
+    var person1 = new Person('person1')//建一个全新的 Person 对象，并把这个对象赋值给变量 person1；this 会绑定到这个新对象上
+    var person2 = new Person('person2')
+
+    person1.foo1()//调用foo1
+    person1.foo1.call(person2)//让原本属于 person1 的 foo1 方法，执行时 this 指向 person2，最终打印 person2 的 name
+
+    person1.foo2()
+    person1.foo2.call(person2)
+
+    person1.foo3()()
+    person1.foo3.call(person2)()
+    person1.foo3().call(person2)
+
+    person1.foo4()()
+    person1.foo4.call(person2)()
+    person1.foo4().call(person2)
+
+  </script>
+</body>
+
+</html>
